@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Save view-source with Timestamp",
+  "version": "1.0",
+  "icons": {
+    "16": "icon.png"
+    },
+  "description": "Save view-source with local and UTC timestamps.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads"
+  ],
+   
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Save Page Source",
+    "default_icon": {
+      "16": "icon.png"
+    }
+  }
+}
